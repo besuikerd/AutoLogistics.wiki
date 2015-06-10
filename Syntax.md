@@ -66,9 +66,9 @@ Integer = "-?\d+""
 Identifier = "a..z,$,_" { "a..z,$,_,0..9,unicode character over 00C0" } 
 ```
 
-Binary operators are parsed according to their precedence. These are the precedence levels of operands:
+Binary operators are parsed according to their precedence. These are the precedence levels of operators:
 
-| Level | Operands          |
+| Level | Operators         |
 |-------|-------------------|
 | 1     | `* / %`           |
 | 2.    | `+ -`             |
