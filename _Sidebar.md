@@ -1,5 +1,5 @@
 **Language**
 
-* [[Syntax]]
+* [[Grammar]]
 * Virtual Machine
 * [[Code Samples]]
