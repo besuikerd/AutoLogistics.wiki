@@ -1,7 +1,7 @@
 ##Grammar
 
 ```
-Program = List[Statement]
+Program= Statement*
 
 Statement = 
 	Assignment |
