@@ -2,4 +2,4 @@
 
 * [[Syntax]]
 * Virtual Machine
-* Code Samples
+* [[Code Samples]]
