@@ -84,8 +84,8 @@ Binary operators are parsed according to their precedence. These are the precede
 ```
 Coordinate = "(" Expression "," Expression "," Expression ")"
 RelativeCoordinate = "~" Coordinate
-ItemRef = "<" Expression ":" Expression (":" Expression)? ">"
-ItemFilter = Referrable "@" Expression
+ItemRef = "<" Identifier ":" Idenfitier (":" Integer)? ">"
+ItemFilter = Referrable "@" (ListExp | Referrable)
 ```
 
 ### Binary Operands
